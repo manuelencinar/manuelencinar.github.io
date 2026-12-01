@@ -1,0 +1,19 @@
+{
+ "v": 1,
+ "updated": "2026-12-01",
+ "rates": [
+  {
+   "from": "2026-01-01",
+   "tariff": {
+    "power_p1": 0.075903,
+    "power_p2": 0.001988,
+    "margin_fixed": 0.008529,
+    "bono_financing_per_day": 0.024688,
+    "meter_rent_per_day": 0.02663,
+    "electricity_tax": 0.0511269632,
+    "electricity_tax_min_per_kwh": 0.0005,
+    "vat": 0.21
+   }
+  }
+ ]
+}
