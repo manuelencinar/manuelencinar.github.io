@@ -1,7 +1,7 @@
 {
  "v": 1,
  "generated": "2026-12-01",
- "sheetDate": 46349,
+ "sheetDate": 46357,
  "offers": [
   {
    "retailer": "GANA ENERGÍA",
@@ -168,14 +168,14 @@
    "battery_per_day": 0,
    "permanence": false,
    "price_months": 36,
-   "note": "OJO, estos precios solo hasta 5kW de potencia",
+   "note": "Más de 5.000kWh/año otra tarifa mucho peor!! Ojo al contrato",
    "permanence_text": "NO",
    "note2": "Algunos dicen que han llamado y los ofrecen a 0,03. En su página web no está indicado",
    "max_power": 5,
    "business": "no",
    "surplus_mode": "nocomp",
-   "last_change": 46338,
-   "consumption_limit": null,
+   "last_change": 46350,
+   "consumption_limit": 5000,
    "referral": "no"
   },
   {
@@ -360,9 +360,9 @@
    "power_p1": 0.094493,
    "power_p2": 0.094493,
    "energy": [
-    0.183572,
-    0.11393,
-    0.086176
+    0.22357,
+    0.15393,
+    0.12618
    ],
    "surplus": 0.07,
    "battery_per_day": 0,
@@ -374,7 +374,7 @@
    "max_power": 15,
    "business": "NO",
    "surplus_mode": "legal",
-   "last_change": 46318,
+   "last_change": 46357,
    "consumption_limit": 4000,
    "referral": "NO"
   },
@@ -385,9 +385,9 @@
    "power_p1": 0.08443126849315068,
    "power_p2": 0.0019874602739726028,
    "energy": [
-    0.26380000000000003,
-    0.1948,
-    0.1768
+    0.269,
+    0.19999999999999998,
+    0.182
    ],
    "surplus": 0.02,
    "battery_per_day": 0,
@@ -399,7 +399,7 @@
    "max_power": 10,
    "business": "SI*",
    "surplus_mode": "energía",
-   "last_change": 46349,
+   "last_change": 46357,
    "consumption_limit": null,
    "referral": "NO"
   }
