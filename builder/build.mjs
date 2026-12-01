@@ -21,11 +21,15 @@ const status = { checked: new Date().toISOString(), ok: false, error: null, offe
 async function loadSheet() {
   const file = process.argv[2];
   if (file) return new Uint8Array(readFileSync(file));
-  const url = process.env.SHEET_URL;
+  const url = (process.env.SHEET_URL || '').replace(/^[\s﻿]+|[\s﻿]+$/g, '');   // un salto de línea o BOM al guardar el secreto lo invalidaría
   if (!url) throw new Error('falta el secreto SHEET_URL en el repositorio');
   let res;
   try { res = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(60000) }); }
-  catch (e) { throw new Error('no se pudo descargar la hoja de Dropbox (' + (e.cause?.code || e.name) + ')'); }
+  catch (e) {
+    // Sin enseñar el enlace: solo su forma, para poder arreglar un secreto mal guardado.
+    const shape = e.cause?.code === 'ERR_INVALID_URL' ? ` (el secreto mide ${url.length} caracteres y ${/^https:\/\//.test(url) ? 'empieza por https://' : 'NO empieza por https://'})` : '';
+    throw new Error('no se pudo descargar la hoja de Dropbox (' + (e.cause?.code || e.name) + ')' + shape);
+  }
   if (!res.ok) throw new Error('Dropbox respondió ' + res.status + ' al descargar la hoja (¿bloquea las descargas desde GitHub o caducó el enlace?)');
   const bytes = new Uint8Array(await res.arrayBuffer());
   if (bytes.length > 8 * 1024 * 1024) throw new Error('el fichero descargado es demasiado grande para ser la hoja');
