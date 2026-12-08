@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "sheetDate": 46363,
  "offers": [
   {
@@ -55,7 +55,7 @@
   },
   {
    "retailer": "VISALIA",
-   "plan": "PAN AHORRO 3 MESES",
+   "plan": "PLAN AHORRO 3 MESES",
    "periods": 1,
    "power_p1": 0.063014,
    "power_p2": 0.06314,
@@ -64,7 +64,7 @@
     0.159875,
     0.159875
    ],
-   "surplus": 1.06,
+   "surplus": 0.06,
    "battery_per_day": 0,
    "permanence": false,
    "price_months": 12,
