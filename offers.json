@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated": "2026-12-08",
- "sheetDate": 46363,
+ "generated": "2026-12-09",
+ "sheetDate": 46365,
  "offers": [
   {
    "retailer": "GANA ENERGÍA",
@@ -171,7 +171,7 @@
    "note": "Más de 5.000kWh/año otra tarifa mucho peor!! Ojo al contrato",
    "permanence_text": "NO",
    "note2": "Algunos dicen que han llamado y los ofrecen a 0,03. En su página web no está indicado",
-   "max_power": 5,
+   "max_power": 15,
    "business": "",
    "surplus_mode": "nocomp",
    "last_change": 46350,
@@ -385,9 +385,9 @@
    "power_p1": 0.08443126849315068,
    "power_p2": 0.0019874602739726028,
    "energy": [
-    0.2717,
-    0.2027,
-    0.1847
+    0.2731,
+    0.20409999999999998,
+    0.1861
    ],
    "surplus": 0.02,
    "battery_per_day": 0,
@@ -399,7 +399,7 @@
    "max_power": 10,
    "business": "",
    "surplus_mode": "energía",
-   "last_change": 46363,
+   "last_change": 46365,
    "consumption_limit": null,
    "referral": "NO"
   }
