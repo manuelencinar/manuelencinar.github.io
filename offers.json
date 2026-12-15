@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated": "2026-12-09",
- "sheetDate": 46365,
+ "generated": "2026-12-15",
+ "sheetDate": 46370,
  "offers": [
   {
    "retailer": "GANA ENERGÍA",
@@ -385,9 +385,9 @@
    "power_p1": 0.08443126849315068,
    "power_p2": 0.0019874602739726028,
    "energy": [
-    0.2731,
-    0.20409999999999998,
-    0.1861
+    0.2768,
+    0.20779999999999998,
+    0.1898
    ],
    "surplus": 0.02,
    "battery_per_day": 0,
@@ -399,7 +399,7 @@
    "max_power": 10,
    "business": "",
    "surplus_mode": "energía",
-   "last_change": 46365,
+   "last_change": 46370,
    "consumption_limit": null,
    "referral": "NO"
   }
