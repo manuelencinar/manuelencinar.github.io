@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated": "2026-12-15",
- "sheetDate": 46370,
+ "generated": "2026-12-18",
+ "sheetDate": 46374,
  "offers": [
   {
    "retailer": "GANA ENERGÍA",
@@ -102,56 +102,6 @@
    "last_change": 46327,
    "consumption_limit": null,
    "referral": "NO"
-  },
-  {
-   "retailer": "OCU NIBA",
-   "plan": "Precio por horas",
-   "periods": 3,
-   "power_p1": 0.098,
-   "power_p2": 0.06699999999999999,
-   "energy": [
-    0.186,
-    0.136,
-    0.077
-   ],
-   "surplus": 0.06,
-   "battery_per_day": 0,
-   "permanence": false,
-   "price_months": 12,
-   "note": "compra colectiva OCU",
-   "permanence_text": "NO",
-   "note2": "",
-   "max_power": 15,
-   "business": "",
-   "surplus_mode": "zerofactura",
-   "last_change": 46337,
-   "consumption_limit": null,
-   "referral": "?"
-  },
-  {
-   "retailer": "OCU NIBA",
-   "plan": "Precio Único",
-   "periods": 1,
-   "power_p1": 0.077,
-   "power_p2": 0.077,
-   "energy": [
-    0.126,
-    0.126,
-    0.126
-   ],
-   "surplus": 0.06,
-   "battery_per_day": 0,
-   "permanence": false,
-   "price_months": 12,
-   "note": "compra colectiva ocu",
-   "permanence_text": "NO",
-   "note2": "",
-   "max_power": 15,
-   "business": "",
-   "surplus_mode": "zerofactura",
-   "last_change": 46337,
-   "consumption_limit": null,
-   "referral": "?"
   },
   {
    "retailer": "ENI PLENITUDE",
@@ -385,9 +335,9 @@
    "power_p1": 0.08443126849315068,
    "power_p2": 0.0019874602739726028,
    "energy": [
-    0.2768,
-    0.20779999999999998,
-    0.1898
+    0.2853,
+    0.2163,
+    0.1983
    ],
    "surplus": 0.02,
    "battery_per_day": 0,
@@ -399,7 +349,7 @@
    "max_power": 10,
    "business": "",
    "surplus_mode": "energía",
-   "last_change": 46370,
+   "last_change": 46374,
    "consumption_limit": null,
    "referral": "NO"
   }
