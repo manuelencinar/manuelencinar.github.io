@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated": "2026-12-23",
- "sheetDate": 46379,
+ "generated": "2027-01-01",
+ "sheetDate": 46388,
  "offers": [
   {
    "retailer": "GANA ENERGÍA",
@@ -79,40 +79,15 @@
    "referral": "NO"
   },
   {
-   "retailer": "CHC",
-   "plan": "PLAN Estrella dúo (5 meses)",
-   "periods": 1,
-   "power_p1": 0.105277,
-   "power_p2": 0.08075,
-   "energy": [
-    0.139,
-    0.139,
-    0.139
-   ],
-   "surplus": 0.04,
-   "battery_per_day": 0,
-   "permanence": false,
-   "price_months": 12,
-   "note": "",
-   "permanence_text": "no",
-   "note2": "10€ DURANTE 5 MESES. SE INCLUYE EN LOS CÁLCULOS",
-   "max_power": 15,
-   "business": "",
-   "surplus_mode": "energía",
-   "last_change": 46378,
-   "consumption_limit": null,
-   "referral": "NO"
-  },
-  {
    "retailer": "ENI PLENITUDE",
    "plan": "FÁCIL PLUS 36 MESES",
    "periods": 1,
-   "power_p1": 0.112498,
-   "power_p2": 0.112498,
+   "power_p1": 0.111111,
+   "power_p2": 0.111111,
    "energy": [
-    0.089992,
-    0.089992,
-    0.089992
+    0.129999,
+    0.129999,
+    0.129999
    ],
    "surplus": 0,
    "battery_per_day": 0,
@@ -120,11 +95,11 @@
    "price_months": 36,
    "note": "Más de 5.000kWh/año otra tarifa mucho peor!! Ojo al contrato",
    "permanence_text": "NO",
-   "note2": "Algunos dicen que han llamado y los ofrecen a 0,03. En su página web no está indicado",
+   "note2": "Algunos dicen que han llamado y los exc. los ofrecen a 0,03. En su página web no está indicado",
    "max_power": 15,
    "business": "",
    "surplus_mode": "nocomp",
-   "last_change": 46350,
+   "last_change": 46388,
    "consumption_limit": 5000,
    "referral": "no"
   },
@@ -285,9 +260,9 @@
    "power_p1": 0.08443126849315068,
    "power_p2": 0.0019874602739726028,
    "energy": [
-    0.2834,
-    0.21439999999999998,
-    0.1964
+    0.26430000000000003,
+    0.1953,
+    0.1773
    ],
    "surplus": 0.02,
    "battery_per_day": 0,
@@ -299,7 +274,7 @@
    "max_power": 10,
    "business": "",
    "surplus_mode": "energía",
-   "last_change": 46379,
+   "last_change": 46388,
    "consumption_limit": null,
    "referral": "NO"
   }
